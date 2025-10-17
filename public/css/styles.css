@@ -1,0 +1,237 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff28;
+  color: #212529;
+  scroll-behavior: smooth;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar-brand {
+  background: #000;
+  color: #fff !important;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-weight: 700;
+}
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.nav-link:hover {
+  color: #007bff !important;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+}
+.profile-img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.4s ease;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(0, 0, 244, 0.3);
+  
+}
+.profile-img:hover {
+  transform: scale(1.03);
+}
+
+.logo-img:hover {
+  transform: scale(1.03);
+}
+.circle-lg {
+  width: 50px;  /* Ukuran besar */
+  height: 50px;
+  border-radius: 50%;  /* Membuatnya bulat */
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  margin-left: 10px;
+  padding-left: 25px;
+  border-left: 3px solid #007bff;
+}
+.timeline-item {
+  margin-bottom: 30px;
+}
+.timeline-item h4 {
+  font-weight: 700;
+  color: inherit;
+}
+.timeline-item ul {
+  margin-left: 20px;
+}
+
+/* Project Cards */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons */
+.btn-success {
+  background-color: #25d366;
+  border: none;
+}
+.btn-success:hover {
+  background-color: #1db954;
+}
+
+/* ===== DARK MODE ===== */
+body.dark-mode {
+  background-color: #121212;
+  color: #f8f9fa;
+}
+body.dark-mode .navbar {
+  background-color: #1c1c1c !important;
+}
+body.dark-mode .nav-link {
+  color: #e0e0e0 !important;
+}
+body.dark-mode .nav-link:hover {
+  color: #0d6efd !important;
+}
+body.dark-mode .bg-light {
+  background-color: #1c1c1c !important;
+}
+body.dark-mode .card {
+  background-color: #222 !important;
+  color: #f8f9fa;
+}
+body.dark-mode footer {
+  border-top-color: #333;
+  color: #aaa;
+}
+
+desc {
+  color: black !important;  /* Warna hitam untuk mode terang */
+}
+body.dark-mode .desc {
+  color: white !important;  /* Warna putih untuk mode gelap */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+  .profile-img {
+    margin-bottom: 20px;
+  }
+}
+
+/* ==== Tech Stack Section ==== */
+.tech-marquee {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.tech-items {
+  display: flex;
+  gap: 50px;
+  animation: scrollTech 25s linear infinite;
+  align-items: center;
+}
+
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 100px;
+  transition: transform 0.3s ease;
+}
+
+.tech-item i {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.tech-item p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.tech-item:hover {
+  transform: scale(1.15);
+}
+
+/* Animasi auto-scroll */
+@keyframes scrollTech {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Dark Mode Support */
+body.dark-mode .tech-item p {
+  color: #e0e0e0;
+}
+body.dark-mode .bg-light {
+  background-color: #1c1c1c !important;
+}
+
+section {
+  scroll-margin-top: 80px; /* biar gak ketutup navbar */
+}
+
+.navbar .nav-link.active {
+  color: #0d6efd !important;
+  font-weight: 600;
+}
+#themeToggle {
+    border: none;
+    background: transparent; /* transparan */
+    cursor: pointer;
+    font-size: 24px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s;
+    color: inherit; /* mengikuti warna teks body */
+  }
+
+  /* Experience Cards */
+.experience-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.experience-card ul {
+  padding-left: 1rem;
+  margin-bottom: 0;
+}
+
+.experience-card li {
+  margin-bottom: 0.4rem;
+}
+
+/* Icon color for timeline */
+.experience-card i {
+  font-size: 1.2rem;
+}

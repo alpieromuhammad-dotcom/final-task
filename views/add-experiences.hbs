@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Experience</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light py-5">
+
+  <div class="container">
+    <div class="card shadow-sm mx-auto" style="max-width: 600px;">
+      <div class="card-body">
+        <h3 class="fw-bold mb-3 text-center">Edit Experience 💼</h3>
+        <form action="/edit-experience/{{experience.id}}" method="POST">
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Position</label>
+            <input type="text" name="position" class="form-control" value="{{experience.position}}" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Company</label>
+            <input type="text" name="company" class="form-control" value="{{experience.company}}" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Period</label>
+            <input type="text" name="period" class="form-control" value="{{experience.period}}" placeholder="contoh: 2023 - Sekarang" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Description</label>
+            <textarea name="desc" rows="3" class="form-control" placeholder="Deskripsi singkat pekerjaan" required>{{experience.desc}}</textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100 fw-semibold">Update Experience</button>
+        </form>
+        <a href="/" class="btn btn-link w-100 mt-3">← Kembali</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
